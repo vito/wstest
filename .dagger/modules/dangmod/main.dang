@@ -1,0 +1,13 @@
+type Dangmod {
+  pub source: Directory!
+
+  new(source: Workspace!) {
+    self.source = source.directory(".", exclude: ["*", "!app.dang"])
+    self
+  }
+
+  pub ls(buster: String! = ""): [String!] {
+    print("im listing bro")
+    source.entries
+  }
+}

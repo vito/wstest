@@ -1,0 +1,7 @@
+{
+  "name": "dangmod",
+  "engineVersion": "v0.19.12-20260211233134-dev-c5c62d196ffd",
+  "sdk": {
+    "source": "github.com/vito/dang/dagger-sdk@5f39b2291c366e4c09fdbd69f96357f344715422"
+  }
+}
